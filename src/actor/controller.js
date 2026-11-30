@@ -3,7 +3,6 @@ import { ObjectId } from "mongodb";
 import { Actor } from "./actor.js";
 import { db } from "../common/db.js";
 
-const DATABASE_NAME = "cine-db";
 const ACTOR_COLLECTION = "actores";
 const PELICULA_COLLECTION = "peliculas";
 export const actorCollection = db.collection(ACTOR_COLLECTION);

@@ -54,4 +54,4 @@ export async function cerrarDB() {
   }
 }
 
-export { client, db, DATABASE_NAME, URI };
+export { client, db, "cine-db", URI };
