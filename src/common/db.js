@@ -42,6 +42,7 @@ const client = new MongoClient(URI);
 export async function conectarDB() {
   if (db) return db;
   await client.connect();
+  db = client.db("cine-db");
   console.log("You successfully connected to MongoDB!");
   return db;
 }
@@ -49,7 +50,6 @@ export async function conectarDB() {
 export async function cerrarDB() {
   if (client) {
     await client.close();
-    client = null;
     db = null;
   }
 }
